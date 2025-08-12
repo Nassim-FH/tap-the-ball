@@ -1,0 +1,25 @@
+name: tap_the_ball
+description: "A modern, beautiful Flutter ball tapping game with amazing visual effects and features."
+publish_to: 'none'
+version: 0.1.0
+
+environment:
+  sdk: ^3.8.1
+
+dependencies:
+  flutter:
+    sdk: flutter
+  shared_preferences: ^2.2.2  # For saving high scores and settings
+  audioplayers: ^5.2.1        # For sound effects
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+  
+  # Add sound assets
+  assets:
+    - assets/sounds/
